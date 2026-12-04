@@ -41,7 +41,7 @@ requirements:
         - xorg-xorgproto
     - libiconv
     - if: not linux
-      then: libintl-devel <1
+      then: libintl-devel
     - gstreamer         ==${{ version }}
     - gst-plugins-base  ==${{ version }}
     - gobject-introspection
