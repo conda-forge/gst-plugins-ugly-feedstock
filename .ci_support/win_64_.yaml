@@ -12,6 +12,8 @@ glib:
 - '2'
 libiconv:
 - '1'
+libintl_devel:
+- '0.22'
 target_platform:
 - win-64
 x264:
